@@ -1,9 +1,9 @@
---- SAOImageDS9-8.6/tkimg/libtiff/configure	2024-08-09 12:57:52.000000000 -0400
-+++ patchdir/tkimg/libtiff/configure	2025-04-23 12:43:41.613587759 -0400
-@@ -5250,7 +5250,8 @@
+--- SAOImageDS9-8.8.1/tkimg/libtiff/configure	2026-11-04 13:04:20.000000000 -0300
++++ SAOImageDS9-8.8.1_patch/tkimg/libtiff/configure	2026-12-04 19:42:25.021204901 -0300
+@@ -5717,7 +5717,8 @@
  fi
  ${srcdir}/../compat/libtiff/configure --disable-zlib --disable-zstd --disable-lzma \
- 	--disable-pixarlog --disable-jpeg --disable-jbig --disable-webp \
+ 	--disable-pixarlog --disable-jpeg --disable-jbig --disable-webp --disable-lerc \
 -	"--with-CC=$TIFFCC" $TIFFHOST
 +	"--with-CC=$TIFFCC" \
 +	"--x-includes=${x_includes}" "--x-libraries=${x_libraries}" $TIFFHOST

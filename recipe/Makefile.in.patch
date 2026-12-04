@@ -1,5 +1,5 @@
---- SAOImageDS9-8.4.1/unix/Makefile.in	2022-12-16 18:30:11.000000000 -0400
-+++ patchdir/unix/Makefile.in	2023-03-15 17:37:29.000000000 -0400
+--- SAOImageDS9-8.8.1/unix/Makefile.in	2026-11-04 13:04:20.000000000 -0300
++++ SAOImageDS9-8.8.1_patch/unix/Makefile.in	2026-12-04 19:14:11.627722569 -0300
 @@ -8,6 +8,8 @@
  datarootdir	= @datarootdir@
  datadir		= @datadir@
@@ -15,9 +15,9 @@
  CACHE		= --config-cache --cache-file=$(prefix)/config.cache
 +WITHX11         = --x-includes=$(x_includes) --x-libraries=$(x_libraries)
  
- #--------------------------build
- 
-@@ -62,6 +65,7 @@
+ ifneq ($(TCL_MAJOR_VERSION),9)
+ TCLZIPFS	= tclzipfs
+@@ -66,6 +69,7 @@
  	cd tk$(TCL_VERSION)/unix; \
  	./configure \
  	$(TKFLAGS) \
