@@ -14,8 +14,6 @@ source:
     - Makefile.in.patch
     - make.include.patch
     - libtiff_configure.patch
-    - pngpriv.h.patch
-    - zutil.h.patch
 
 build:
   number: {{ number }}
