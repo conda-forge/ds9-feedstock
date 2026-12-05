@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/SAOImageDS9/SAOImageDS9/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: a3f8e7ee9dd051ad88593337c77edbb64a896841523541ac43c487ea823f33fa
+  sha256: d6bc091b97078a48489f5ea84fc0c16ede09844d0d2eb72cea5d399f4e7844f2
   patches:
     - configure.patch
     - Makefile.in.patch
